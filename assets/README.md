@@ -1,0 +1,3 @@
+# Assets
+
+Images, logos, icons, and other static resources.
